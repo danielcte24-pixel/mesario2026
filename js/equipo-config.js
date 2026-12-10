@@ -7,7 +7,7 @@
    - diseno: "mujer", "hombre" o "cte" (el sobre y estilo de la carta).
    ===================================================================== */
 window.MESARIO_CONFIG = {
-  CONEXION: { databaseURL: "https://danielcte24-pixel.github.io/mesario2026/" },
+  CONEXION: { databaseURL: "" },
   INTEGRANTES: [
     { id: 1, nombre: "Ruth", codigo: "XRKJFS", diseno: "mujer",
       frase: "Eres una persona alegre; aunque a veces te veas seria, tienes momentos divertidos y un carisma único. Sigue aportando esa chispa y ese sarcasmo, y sin importar todo, ojalá este año lo hayas pasado de lo mejor. Gracias por llegar hasta aquí; que sigas creciendo y cumpliendo tus metas incluso en los momentos difíciles. Solo diré: sé feliz.",
