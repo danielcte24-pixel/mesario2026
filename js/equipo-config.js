@@ -7,7 +7,7 @@
    - diseno: "mujer", "hombre" o "cte" (el sobre y estilo de la carta).
    ===================================================================== */
 window.MESARIO_CONFIG = {
-  CONEXION: { databaseURL: "" },
+  CONEXION: { databaseURL: "https://mesario2026-default-rtdb.firebaseio.com" },
   INTEGRANTES: [
     { id: 1, nombre: "Ruth", codigo: "XRKJFS", diseno: "mujer",
       frase: "Brillando con luz propia en cada paso de este 2026.",
