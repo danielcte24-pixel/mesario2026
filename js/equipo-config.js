@@ -7,7 +7,7 @@
    - diseno: "mujer" u "hombre" (el sobre y estilo de la carta).
    ===================================================================== */
 window.MESARIO_CONFIG = {
-  CONEXION: { databaseURL: "" },
+  CONEXION: { databaseURL: "https://mesario2026-default-rtdb.firebaseio.com/" },
   /* PRUEBAS: botón "⇪ Subir las 13 cartas" de la pantalla oficial (envía las cartas pendientes de una vez).
      Para retirarlo cuando ya no haga falta: pon subirTodas en false (el botón desaparece). */
   PRUEBAS: { subirTodas: true },
